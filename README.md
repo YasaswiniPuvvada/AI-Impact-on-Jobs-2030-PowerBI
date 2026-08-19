@@ -47,6 +47,7 @@ AI Replacement Risk
 The dashboard provides a data-driven view of how AI may reshape employment across industries, countries, education levels, and experience levels, highlighting the importance of adapting to the evolving future of work.
 
 📁 Project Structure
+
 AI-Impact-on-Jobs-2030-PowerBI/
 │
 ├── README.md
